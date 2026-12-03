@@ -8,7 +8,7 @@ from config import (
     GROQ_API_KEY,
     LLM_MAX_TOKENS,
     GROQ_MODEL,
-    check_config,
+    check_config, 
     configure_logging,
 )
 from schemas import (
@@ -101,7 +101,7 @@ def format_file_boundary_rule(repo_files: list) -> str:
 class DeveloperAgent:
     def __init__(self) -> None:
         check_config()
-        self.model = GROQ_MODEL
+        self.model = GROQ_MODEL # default model, can be overridden per request
 
     def generate_code(
         self,
