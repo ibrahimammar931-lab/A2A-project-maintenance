@@ -24,7 +24,7 @@ from schemas import (
 configure_logging()
 logger = logging.getLogger(__name__)
 
-app = FastAPI(title="Developer Agent API", version="1.0.0")
+app = FastAPI(title="Developer Agent API", version="1.1.0")
 
 
 
