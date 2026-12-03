@@ -185,7 +185,7 @@ class DeveloperAgent:
                 },
                 {"role": "user", "content": prompt},
             ],
-            temperature=0.2,
+            temperature=0.0,
             max_tokens=LLM_MAX_TOKENS,
             response_format={"type": "json_object"},
         )
