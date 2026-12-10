@@ -112,7 +112,7 @@ class DeveloperAgent:
         repo_files: list[RepoFile] | None = None,
         model: str | None = None,
     ) -> DeveloperOutput:
-        logger.info("Developer agent generating initial code")
+        logger.info("Dev agent generating initial code")
         prompt = (
             "Implement the ticket requirements with the smallest possible change set.\n"
             "Focus only on the requested behavior and preserve the existing application structure.\n"
@@ -144,7 +144,7 @@ class DeveloperAgent:
         repo_files: list[RepoFile] | None = None,
         model: str | None = None,
     ) -> DeveloperOutput:
-        logger.info("Developer agent improving code from review feedback")
+        logger.info("Dev agent: improving code from review feedback")
         prompt = (
             "Revise the previous implementation in response to review feedback.\n"
             "Preserve all previously completed ticket functionality. Do not remove or regress existing behavior.\n"
